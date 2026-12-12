@@ -21,7 +21,7 @@ Oxblood stain, blood-red accents, no rounded corners.
 | Visual Studio Code | [basileous-vscode](https://github.com/basileoustheme/basileous-vscode) |
 | Waybar | [basileous-waybar](https://github.com/basileoustheme/basileous-waybar) |
 | Zed | [basileous-zed](https://github.com/basileoustheme/basileous-zed) |
-| Omarchy | [omarchy-basileous-dark-theme](https://github.com/afterdamage/omarchy-basileous-dark-theme) |
+| Omarchy | [omarchy-basileous-dark-theme](https://github.com/basileoustheme/omarchy-basileous-dark-theme) |
 
 ## Palette
 
