@@ -1,0 +1,50 @@
+name: Submit a new port
+description: You've built Basileous for an app and want it added to the org.
+title: "New port: "
+labels: ["new port"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for building a port! Please check the [contributing guide](https://github.com/basileoustheme/.github/blob/main/CONTRIBUTING.md) before submitting.
+  - type: input
+    id: app
+    attributes:
+      label: App
+      description: Name of the app, with a link to its website.
+      placeholder: "kitty — https://sw.kovidgoyal.net/kitty/"
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: Your repository
+      description: Link to the repo with your port, named basileous-<app>.
+      placeholder: "https://github.com/you/basileous-kitty"
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag in at least one screenshot of Basileous Dark and one of Basileous Light.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: Both Basileous Dark and Basileous Light are included
+          required: true
+        - label: Only colours from the Basileous palette are used
+          required: true
+        - label: The README has install steps and screenshots
+          required: true
+        - label: The repo is MIT licensed
+          required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Limitations of the app, colour slots you couldn't map, plans to publish to a store, etc.

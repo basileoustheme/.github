@@ -1,0 +1,27 @@
+name: Request a port
+description: Ask for Basileous to be made for an app.
+title: "Port request: "
+labels: ["port request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please search existing issues first. If the app has already been requested, add a 👍 to that issue instead.
+  - type: input
+    id: app
+    attributes:
+      label: App
+      description: Name of the app, with a link to its website.
+    validations:
+      required: true
+  - type: textarea
+    id: theming
+    attributes:
+      label: How does the app support themes?
+      description: Link to its theming docs if you know them.
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - label: I'd like to build this port myself
