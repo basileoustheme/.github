@@ -1,0 +1,32 @@
+name: Maintain a port
+description: Adopt a port, help maintain one, or step down as a maintainer.
+title: "Maintainer: "
+labels: ["maintainer"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for wanting to look after a port! Read [Maintaining a port](https://github.com/basileoustheme/.github/blob/main/CONTRIBUTING.md#maintaining-a-port) first, and check [MAINTAINERS.md](https://github.com/basileoustheme/.github/blob/main/MAINTAINERS.md) for ports that need someone.
+  - type: dropdown
+    id: request
+    attributes:
+      label: What would you like to do?
+      options:
+        - Adopt a port that's looking for a maintainer
+        - Co-maintain a port alongside its current maintainer
+        - Step down as a maintainer
+    validations:
+      required: true
+  - type: input
+    id: port
+    attributes:
+      label: Port
+      description: Link to the port's repository.
+      placeholder: "https://github.com/basileoustheme/basileous-kitty"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: About you
+      description: Do you use the app day to day? Links to pull requests or issues you've worked on (on this port or elsewhere) help. Skip this if you're stepping down.
