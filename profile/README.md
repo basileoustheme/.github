@@ -15,6 +15,7 @@ Oxblood stain, blood-red accents, no rounded corners.
 | Claude Code | [basileous-claude-code](https://github.com/basileoustheme/basileous-claude-code) |
 | Firefox | [basileous-firefox](https://github.com/basileoustheme/basileous-firefox) |
 | Ghostty | [basileous-ghostty](https://github.com/basileoustheme/basileous-ghostty) |
+| GTK 3 / GTK 4 | [basileous-gtk](https://github.com/basileoustheme/basileous-gtk) |
 | KDE Plasma | [basileous-kde-plasma](https://github.com/basileoustheme/basileous-kde-plasma) |
 | kitty | [basileous-kitty](https://github.com/basileoustheme/basileous-kitty) |
 | Konsole | [basileous-konsole](https://github.com/basileoustheme/basileous-konsole) |

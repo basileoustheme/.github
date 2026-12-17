@@ -13,6 +13,7 @@ Want to help with a port? [Open a maintainer issue](https://github.com/basileous
 | Claude Code | [basileous-claude-code](https://github.com/basileoustheme/basileous-claude-code) | [@afterdamage](https://github.com/afterdamage) | Maintained |
 | Firefox | [basileous-firefox](https://github.com/basileoustheme/basileous-firefox) | [@afterdamage](https://github.com/afterdamage) | Maintained |
 | Ghostty | [basileous-ghostty](https://github.com/basileoustheme/basileous-ghostty) | [@afterdamage](https://github.com/afterdamage) | Maintained |
+| GTK 3 / GTK 4 | [basileous-gtk](https://github.com/basileoustheme/basileous-gtk) | [@afterdamage](https://github.com/afterdamage) | Maintained |
 | KDE Plasma | [basileous-kde-plasma](https://github.com/basileoustheme/basileous-kde-plasma) | [@afterdamage](https://github.com/afterdamage) | Maintained |
 | kitty | [basileous-kitty](https://github.com/basileoustheme/basileous-kitty) | [@afterdamage](https://github.com/afterdamage) | Maintained |
 | Konsole | [basileous-konsole](https://github.com/basileoustheme/basileous-konsole) | [@afterdamage](https://github.com/afterdamage) | Maintained |
