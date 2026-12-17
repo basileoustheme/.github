@@ -17,6 +17,7 @@ Want to help with a port? [Open a maintainer issue](https://github.com/basileous
 | kitty | [basileous-kitty](https://github.com/basileoustheme/basileous-kitty) | [@afterdamage](https://github.com/afterdamage) | Maintained |
 | Konsole | [basileous-konsole](https://github.com/basileoustheme/basileous-konsole) | [@afterdamage](https://github.com/afterdamage) | Maintained |
 | Neovim | [basileous-neovim](https://github.com/basileoustheme/basileous-neovim) | [@afterdamage](https://github.com/afterdamage) | Maintained |
+| OBS Studio | [basileous-OBS-studio](https://github.com/basileoustheme/basileous-OBS-studio) | [@afterdamage](https://github.com/afterdamage) | Maintained |
 | Omarchy (Dark) | [omarchy-basileous-dark-theme](https://github.com/basileoustheme/omarchy-basileous-dark-theme) | [@afterdamage](https://github.com/afterdamage) | Maintained |
 | Omarchy (Light) | [omarchy-basileous-light-theme](https://github.com/basileoustheme/omarchy-basileous-light-theme) | [@afterdamage](https://github.com/afterdamage) | Maintained |
 | Visual Studio Code | [basileous-vscode](https://github.com/basileoustheme/basileous-vscode) | [@afterdamage](https://github.com/afterdamage) | Maintained |

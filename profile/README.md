@@ -19,6 +19,7 @@ Oxblood stain, blood-red accents, no rounded corners.
 | kitty | [basileous-kitty](https://github.com/basileoustheme/basileous-kitty) |
 | Konsole | [basileous-konsole](https://github.com/basileoustheme/basileous-konsole) |
 | Neovim | [basileous-neovim](https://github.com/basileoustheme/basileous-neovim) |
+| OBS Studio | [basileous-OBS-studio](https://github.com/basileoustheme/basileous-OBS-studio) |
 | Visual Studio Code | [basileous-vscode](https://github.com/basileoustheme/basileous-vscode) |
 | Waybar | [basileous-waybar](https://github.com/basileoustheme/basileous-waybar) |
 | Zed | [basileous-zed](https://github.com/basileoustheme/basileous-zed) |
